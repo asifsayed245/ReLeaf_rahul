@@ -602,10 +602,10 @@ export default function HomePage() {
   return (
     <>
       <Helmet>
-        <title>{`${config.ownerTitle} | Releaf — ${config.ownerName}`}</title>
+        <title>{`Sober Coach in Mumbai & Online India | Releaf — ${config.ownerName}`}</title>
         <meta
           name="description"
-          content={`I've been where you are. ${config.certifications}. Personalised sobriety coaching, sober companion support, and rehab transition guidance. Free 30-min consultation.`}
+          content="I've been where you are. 10 years sober, certified CBT coach. Personalised sobriety coaching, sober companion support, and rehab transition guidance across India. Free 30-min consultation."
         />
         <meta property="og:title" content={`${config.ownerTitle} | Releaf — ${config.ownerName}`} />
         <meta property="og:description" content={`Sobriety coaching from someone who has been exactly where you are. ${config.certifications}.`} />
