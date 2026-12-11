@@ -1,4 +1,5 @@
 {
+  "trailingSlash": false,
   "headers": [
     {
       "source": "/sitemap.xml",
@@ -16,11 +17,45 @@
   "redirects": [
     { "source": "/sitemap/xml", "destination": "/sitemap.xml", "permanent": true },
     { "source": "/contact", "destination": "/book", "permanent": true },
-    { "source": "/contact/", "destination": "/book", "permanent": true }
+
+    { "source": "/sitemap_index.xml", "destination": "/sitemap.xml", "permanent": true },
+    { "source": "/page-sitemap.xml", "destination": "/sitemap.xml", "permanent": true },
+    { "source": "/post-sitemap.xml", "destination": "/sitemap.xml", "permanent": true },
+
+    { "source": "/home", "destination": "/", "permanent": true },
+    { "source": "/about", "destination": "/my-story", "permanent": true },
+    { "source": "/services", "destination": "/how-i-help", "permanent": true },
+    { "source": "/case-studies", "destination": "/stories", "permanent": true },
+    { "source": "/business-deck", "destination": "/", "permanent": true },
+    { "source": "/mental-health", "destination": "/how-i-help", "permanent": true },
+    { "source": "/personality-disorder-treatment", "destination": "/how-i-help", "permanent": true },
+    { "source": "/alcohol-detox", "destination": "/what-i-treat/alcohol", "permanent": true },
+    { "source": "/drug-detox", "destination": "/what-i-treat/drug-addiction", "permanent": true },
+    { "source": "/drug-addiction-treatment", "destination": "/what-i-treat/drug-addiction", "permanent": true },
+    { "source": "/marijuana-addiction-treatment", "destination": "/what-i-treat/drug-addiction", "permanent": true },
+    { "source": "/heroin-addiction-treatment", "destination": "/what-i-treat/drug-addiction", "permanent": true },
+    { "source": "/cocaine-addiction-treatment", "destination": "/what-i-treat/cocaine", "permanent": true },
+    { "source": "/depression-treatment", "destination": "/what-i-treat/depression", "permanent": true },
+    { "source": "/mood-disorder-treatment", "destination": "/what-i-treat/depression", "permanent": true },
+    { "source": "/anxiety-treatment", "destination": "/what-i-treat/anxiety", "permanent": true },
+    { "source": "/how-i-help/:service(sober-coaching|sober-companion|rehab-support|sessions)", "destination": "/how-i-help", "permanent": true },
+
+    { "source": "/healing-beyond-rehab-the-rise-of-holistic-community-based-recovery-in-india", "destination": "/blog/healing-beyond-rehab", "permanent": true },
+    { "source": "/unlock-a-healthier-happier-life-sobriety-and-life-coaching-consultations-at-releaf-co-in", "destination": "/blog/unlock-a-healthier-happier-life-sobriety-and-life-coaching-consultations", "permanent": true },
+    { "source": "/addiction-isnt-just-about-the-substance-its-about-whats-going-on-inside", "destination": "/blog/addiction-isnt-just-about-the-substance", "permanent": true },
+    { "source": "/why-sobriety-coaching-is-the-best-alternative-to-rehab-in-mumbai", "destination": "/blog/why-sobriety-coaching-is-the-best-alternative-to-rehab-in-mumbai", "permanent": true },
+    { "source": "/top-5-challenges-of-staying-sober-in-mumbai-and-how-to-overcome-them", "destination": "/blog/top-5-challenges-of-staying-sober-in-mumbai", "permanent": true },
+    { "source": "/a-letter-of-gratitude-to-rahul-seth-and-releaf-co-in", "destination": "/blog/a-letter-of-gratitude-to-rahul-seth-and-releaf", "permanent": true },
+    { "source": "/how-rahul-seth-helped-me-find-myself-again", "destination": "/blog/how-rahul-seth-helped-me-find-myself-again", "permanent": true },
+    { "source": "/finding-freedom-how-rahul-seth-helped-me-break-free-from-addiction", "destination": "/blog/finding-freedom-how-rahul-seth-helped-me-break-free-from-addiction", "permanent": true },
+    { "source": "/motivation-to-achieve-sobriety-your-path-to-a-healthier-happier-life", "destination": "/blog/motivation-to-achieve-sobriety-your-path-to-a-healthier-happier-life", "permanent": true },
+    { "source": "/from-relapse-to-resilience-the-inspiring-journey-of-rahul-seth-founder-of-releaf", "destination": "/blog/from-relapse-to-resilience-the-inspiring-journey-of-rahul-seth", "permanent": true },
+    { "source": "/10-motivational-steps-to-recovery-from-addiction-a-path-to-a-healthier-happier-you", "destination": "/blog/10-motivational-steps-to-recovery-from-addiction", "permanent": true },
+    { "source": "/how-rahul-seth-helped-me-reclaim-my-life-by-anil-sharma", "destination": "/blog/how-rahul-seth-helped-me-reclaim-my-life", "permanent": true }
   ],
   "rewrites": [
-    { "source": "/sitemap.xml", "destination": "/sitemap.xml" },
-    { "source": "/robots.txt", "destination": "/robots.txt" },
-    { "source": "/((?!api/).*)", "destination": "/index.html" }
+    { "source": "/admin", "destination": "/index.html" },
+    { "source": "/admin/(.*)", "destination": "/index.html" },
+    { "source": "/blog/(.*)", "destination": "/index.html" }
   ]
 }

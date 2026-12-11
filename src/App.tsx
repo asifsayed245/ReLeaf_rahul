@@ -10,6 +10,7 @@ import BlogPage from './pages/BlogPage'
 import BlogPostPage from './pages/BlogPostPage'
 import ConditionPage from './pages/ConditionPage'
 import SitemapPage from './pages/SitemapPage'
+import NotFoundPage from './pages/NotFoundPage'
 import ScrollToTop from './components/ScrollToTop'
 
 // Admin CMS
@@ -58,6 +59,7 @@ function App() {
           <Route path="blog/:slug" element={<BlogPostPage />} />
           <Route path="what-i-treat/:condition" element={<ConditionPage />} />
           <Route path="sitemap" element={<SitemapPage />} />
+          <Route path="*" element={<NotFoundPage />} />
         </Route>
 
         {/* Admin CMS */}

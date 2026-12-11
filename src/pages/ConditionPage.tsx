@@ -239,8 +239,8 @@ export default function ConditionPage() {
         <title>{data.seoTitle}</title>
         <meta name="description" content={data.metaDesc} />
         <meta property="og:title" content={data.seoTitle} />
-        <meta property="og:url" content={`https://releaf.co.in/what-i-treat/${data.slug}/`} />
-        <link rel="canonical" href={`https://releaf.co.in/what-i-treat/${data.slug}/`} />
+        <meta property="og:url" content={`https://releaf.co.in/what-i-treat/${data.slug}`} />
+        <link rel="canonical" href={`https://releaf.co.in/what-i-treat/${data.slug}`} />
         <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
       </Helmet>
 

@@ -19,8 +19,8 @@ export default function BlogPage() {
           content="Honest articles about sobriety, recovery, and the journey to a better life. Written by Rahul Seth — sobriety coach, 10 years sober."
         />
         <meta property="og:title" content="Blog — Sobriety, Recovery & Coaching Insights | Releaf" />
-        <meta property="og:url" content="https://releaf.co.in/blog/" />
-        <link rel="canonical" href="https://releaf.co.in/blog/" />
+        <meta property="og:url" content="https://releaf.co.in/blog" />
+        <link rel="canonical" href="https://releaf.co.in/blog" />
       </Helmet>
 
       {/* Hero */}

@@ -53,8 +53,8 @@ export default function StoriesPage() {
           content="Real stories from real people. Read about the recovery journeys I've had the privilege of walking alongside. Names changed for privacy."
         />
         <meta property="og:title" content="Recovery Stories — Real Journeys | Releaf" />
-        <meta property="og:url" content="https://releaf.co.in/stories/" />
-        <link rel="canonical" href="https://releaf.co.in/stories/" />
+        <meta property="og:url" content="https://releaf.co.in/stories" />
+        <link rel="canonical" href="https://releaf.co.in/stories" />
       </Helmet>
 
       {/* Hero */}

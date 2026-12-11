@@ -23,16 +23,31 @@ const routesToPrerender = [
   '/what-i-treat/anxiety',
   '/what-i-treat/depression',
   '/what-i-treat/cocaine',
-  ...blogSlugs.map(slug => `/blog/${slug}`)
+  ...blogSlugs.map(slug => `/blog/${slug}`),
+  '/404'
 ]
 
 for (const url of routesToPrerender) {
   const helmetContext = {}
-  const appHtml = render(url, helmetContext)
-  
+  let appHtml = render(url, helmetContext)
+
+  // React 19 renders <Helmet> tags inline in the body, where Google ignores
+  // canonicals. Move the page's title/meta/canonical into <head>, replacing
+  // the template's home-page defaults.
+  const headTagRe = /<title>[\s\S]*?<\/title>|<meta (?:name|property)="[^"]+"[^>]*\/?>|<link rel="canonical"[^>]*\/?>/g
+  const pageHeadTags = appHtml.match(headTagRe) || []
+  appHtml = appHtml.replace(headTagRe, '')
+
   const { helmet } = helmetContext
-  let html = template.replace(`<!--app-html-->`, appHtml)
-  
+  let html = template
+  for (const tag of pageHeadTags) {
+    const meta = tag.match(/^<meta (name|property)="([^"]+)"/)
+    if (tag.startsWith('<title>')) html = html.replace(/<title>[\s\S]*?<\/title>\s*/, '')
+    else if (meta) html = html.replace(new RegExp(`<meta ${meta[1]}="${meta[2]}"[^>]*>\\s*`), '')
+  }
+  html = html.replace('</head>', `${pageHeadTags.join('\n')}\n</head>`)
+  html = html.replace(`<!--app-html-->`, () => appHtml)
+
   if (helmet) {
     if (helmet.title) {
       html = html.replace(/<title>.*?<\/title>/, helmet.title.toString())
@@ -41,7 +56,7 @@ for (const url of routesToPrerender) {
     html = html.replace('</head>', `${metaAndLinks}\n</head>`)
   }
 
-  const filePath = url === '/' ? 'index.html' : `${url.replace(/^\//, '')}/index.html`
+  const filePath = url === '/' ? 'index.html' : url === '/404' ? '404.html' : `${url.replace(/^\//, '')}/index.html`
   const absolutePath = path.resolve(__dirname, 'dist', filePath)
   
   fs.mkdirSync(path.dirname(absolutePath), { recursive: true })

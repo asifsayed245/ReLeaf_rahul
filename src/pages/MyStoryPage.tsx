@@ -42,8 +42,8 @@ export default function MyStoryPage() {
           content={`On ${config.soberSince}, I chose sobriety. Today, ${years} years later, I help others find the same freedom. Read ${config.ownerName}'s personal recovery story and how it shaped Releaf.`}
         />
         <meta property="og:title" content={`My Story — ${config.ownerName}, ${years} Years Sober | Sobriety Coach India`} />
-        <meta property="og:url" content="https://releaf.co.in/my-story/" />
-        <link rel="canonical" href="https://releaf.co.in/my-story/" />
+        <meta property="og:url" content="https://releaf.co.in/my-story" />
+        <link rel="canonical" href="https://releaf.co.in/my-story" />
       </Helmet>
 
       {/* Hero */}

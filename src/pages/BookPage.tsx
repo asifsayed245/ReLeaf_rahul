@@ -59,8 +59,8 @@ export default function BookPage() {
           content="Book a free 30-minute consultation with Rahul Seth, sobriety coach in Mumbai. Confidential, no commitment. WhatsApp or book a call."
         />
         <meta property="og:title" content="Book a Free Consultation — Sobriety Coach Rahul Seth | Releaf" />
-        <meta property="og:url" content="https://releaf.co.in/book/" />
-        <link rel="canonical" href="https://releaf.co.in/book/" />
+        <meta property="og:url" content="https://releaf.co.in/book" />
+        <link rel="canonical" href="https://releaf.co.in/book" />
       </Helmet>
 
       {/* Hero */}

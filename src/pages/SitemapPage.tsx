@@ -16,10 +16,10 @@ const sitePages = [
   {
     section: 'Services',
     links: [
-      { label: 'Sober Coaching', to: '/how-i-help/sober-coaching', description: 'One-on-one sobriety coaching sessions' },
-      { label: 'Sober Companion', to: '/how-i-help/sober-companion', description: 'In-person sober companion support' },
-      { label: 'Rehab Support', to: '/how-i-help/rehab-support', description: 'Pre and post rehabilitation support' },
-      { label: 'Sessions', to: '/how-i-help/sessions', description: 'Individual and group coaching sessions' },
+      { label: 'Sober Coaching', to: '/how-i-help#sober-coaching', description: 'One-on-one sobriety coaching sessions' },
+      { label: 'Sober Companion', to: '/how-i-help#sober-companion', description: 'In-person sober companion support' },
+      { label: 'Rehab Support', to: '/how-i-help#rehab-support', description: 'Pre and post rehabilitation support' },
+      { label: 'Sessions', to: '/how-i-help#sessions', description: 'Individual and group coaching sessions' },
     ],
   },
   {
@@ -46,6 +46,7 @@ export default function SitemapPage() {
     <>
       <Helmet>
         <title>Sitemap | ReLeaf — Sobriety Coaching by Rahul Seth</title>
+        <link rel="canonical" href="https://releaf.co.in/sitemap" />
         <meta name="description" content="Browse all pages on ReLeaf — sobriety coaching, recovery stories, blog articles, and more by Rahul Seth." />
       </Helmet>
 

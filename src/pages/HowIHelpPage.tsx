@@ -49,8 +49,8 @@ export default function HowIHelpPage() {
           content="Recovery looks different for everyone. Sober coaching, sober companion services, rehab transition support, and 1-on-1 sessions. Find the right support for where you are."
         />
         <meta property="og:title" content="How I Help — Sobriety Coaching Services | Releaf" />
-        <meta property="og:url" content="https://releaf.co.in/how-i-help/" />
-        <link rel="canonical" href="https://releaf.co.in/how-i-help/" />
+        <meta property="og:url" content="https://releaf.co.in/how-i-help" />
+        <link rel="canonical" href="https://releaf.co.in/how-i-help" />
       </Helmet>
 
       {/* Hero */}
@@ -72,7 +72,7 @@ export default function HowIHelpPage() {
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
           {services.map((s, i) => (
             <SectionReveal key={i} delay={i * 80}>
-              <div className="card-hover bg-white rounded-2xl border border-forest/8 p-8 sm:p-10">
+              <div id={s.slug} className="card-hover scroll-mt-24 bg-white rounded-2xl border border-forest/8 p-8 sm:p-10">
                 <div className="flex flex-col sm:flex-row gap-8">
                   <div className="shrink-0">
                     <div className="w-16 h-16 rounded-2xl bg-leaf/10 flex items-center justify-center text-leaf">
